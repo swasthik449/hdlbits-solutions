@@ -111,3 +111,33 @@ My Verilog solutions to [HDLBits](https://hdlbits.01xz.net/) problems. The main 
 - Karnaugh map m2014_q3.v
 - Karnaugh map 2012_q1g.v
 - K-map implemented with a multiplexer.v
+- 
+## Sequential Logic/Latches and Flip-Flops
+
+D flip-flop
+D flip-flops
+DFF with reset
+DFF with reset value
+DFF with asynchronous reset
+DFF with byte enable
+D Latch
+DFF
+DFF
+DFF+gate
+Mux and DFF
+Mux and DFF
+DFFs and gates
+Create circuit from truth table
+Detect an edge
+Detect both edges
+Edge capture register
+Dual-edge triggered flip-flop
+## sequential logic/Counters
+Four-bit binary counter
+Decade counter
+Decade counter again
+Slow decade counter
+Counter 1-12
+Counter 1000
+4-digit decimal counter
+12-hour clock
